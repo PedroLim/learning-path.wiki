@@ -1,0 +1,1 @@
+Learning path to learn JavaScrit (basic level)
